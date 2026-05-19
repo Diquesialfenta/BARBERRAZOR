@@ -1,0 +1,6 @@
+{
+  "name": "Razor Barber Studio",
+  "description": "Página web elegante y profesional para Razor Barber Studio en Miraflores, Lima - Cortes, Barbas y Estilo con el más fino detalle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

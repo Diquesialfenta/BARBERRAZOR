@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --color-brand-purple: #c084fc;
+  --color-brand-purple-dark: #3b0764;
+  --color-brand-neon: #a855f7;
+}
+
+@layer utilities {
+  .shadow-elegant-dark {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.8), 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+  .shadow-soft-purple-accent {
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.15);
+  }
+  .text-subtle-glow {
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* Custom scrollbar for premium dark feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F1F22;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4F4F52;
+}
+
+/* Scroll snap scrollbars */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Optimize performance: disable animations until page loads */
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    animation-duration: 0.3s !important;
+  }
+}
